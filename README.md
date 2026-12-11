@@ -6,22 +6,22 @@
 
 | | ФИО | GitHub |
 |---|---|---|
-| Номер команды | | |
-| Студент 1 | | |
-| Студент 2 | | |
+| Номер команды |4 ||
+| Студент 1 | Сибгатуллин Алексей| gaitplay0000|
+| Студент 2 |Тойчибаев Абдуллах | Daimas-hub|
 
-Тема нашего приложения (из задания 3): `впишите сюда`
+Тема нашего приложения (из задания 3): `Соц. сеть`
 
 Ссылка на файл Figma команды (тот же файл, доступ «Anyone with the link → can view»):
 
 ```
-вставьте ссылку сюда
+https://www.figma.com/design/vJDiF0hgBPJW1R5d15eAPA/Untitled?node-id=0-1&t=D1lHL8wr6ZlPmsQF-1
 ```
 
 Ссылка на прототип из задания 11 (доступ «Anyone with the link → can view»):
 
 ```
-вставьте ссылку сюда
+https://www.figma.com/proto/vJDiF0hgBPJW1R5d15eAPA/Untitled?page-id=0%3A1&node-id=115-4622&viewport=-8064%2C-251%2C0.42&t=cEvVaNTNfZCZNDx3-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=115%3A4604
 ```
 
 ## Как устроен сегодняшний день
